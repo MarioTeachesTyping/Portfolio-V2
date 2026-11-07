@@ -5,6 +5,7 @@
 import React from 'react';
 
 import { FaUnity } from "react-icons/fa6";
+import { BsClaude } from "react-icons/bs";
 import { IoHardwareChip } from "react-icons/io5";
 import { BiLogoPostgresql, BiLogoFlask } from "react-icons/bi";
 import { TbBrandThreejs, TbBrandNextjs } from "react-icons/tb";
@@ -12,13 +13,30 @@ import { RiTeamLine, RiGeminiFill, RiSupabaseFill, RiQwenAiFill } from "react-ic
 import { FaPython, FaReact, FaDocker, FaGoogle, FaMedal, FaJava, FaAws, FaLastfmSquare, FaAngular, FaRobot, FaNodeJs } from 'react-icons/fa';
 import { SiOpencv, SiMediapipe, SiCplusplus, SiArduino, SiOllama, SiLangchain, SiTailwindcss, SiJavascript, SiTypescript, SiPrisma, SiBlender,
          SiNginx, SiMinio, SiExpress, SiMongodb, SiFastapi, SiPosthog, SiMapbox, SiLeaflet, SiNvidia, SiAndroidstudio, SiYolo, SiNestjs, SiTauri,
-         SiCodemirror, SiZod, SiNumpy, SiQwen } from 'react-icons/si';
+         SiCodemirror, SiZod, SiNumpy, SiQwen, SiTailscale, SiWebauthn, SiAsus } from 'react-icons/si';
 
 import Tooltip from "../components/Tooltip";
 
 export default function Projects() 
 {
   const projects = [
+    {
+      name: "Backrooms",
+      image: "/videos/projects/backrooms.mp4",
+      is_video: true,
+      badge: "Cal Hacks 13.0 Winner",
+      badge_color: "border-orange-200 text-orange-200",
+      description: "Seven AI agents, each owning a finance job, from reading invoices and paying vendors to calling clients about overdue invoices in a live 3D office.",
+      tech: [<Tooltip text="Python"><FaPython key="python" /></Tooltip>, 
+             <Tooltip text="Claude Agent SDK"><BsClaude key="claude" /></Tooltip>, 
+             <Tooltip text="Tailscale"><SiTailscale key="tailscale" /></Tooltip>, 
+             <Tooltip text="WebAuthn"><SiWebauthn key="webauthn" /></Tooltip>, 
+             <Tooltip text="Next.js"><TbBrandNextjs key="nextjs" /></Tooltip>, 
+             <Tooltip text="ASUS Ascent GX10"><SiAsus key="asus" /></Tooltip>
+      ],
+      team: { icon: <RiTeamLine />, text: "Team Size: 4" },
+      link: "https://devpost.com/software/backrooms-h4o783"
+    },
     {
       name: "Glint",
       image: "/videos/projects/glint.mp4",
