@@ -8,7 +8,7 @@ import { FaUnity } from "react-icons/fa6";
 import { BsClaude } from "react-icons/bs";
 import { IoHardwareChip } from "react-icons/io5";
 import { BiLogoPostgresql, BiLogoFlask } from "react-icons/bi";
-import { TbBrandThreejs, TbBrandNextjs } from "react-icons/tb";
+import { TbBrandThreejs, TbBrandNextjs, TbBrandCSharp } from "react-icons/tb";
 import { RiTeamLine, RiGeminiFill, RiSupabaseFill, RiQwenAiFill } from "react-icons/ri";
 import { FaPython, FaReact, FaDocker, FaGoogle, FaMedal, FaJava, FaAws, FaLastfmSquare, FaAngular, FaRobot, FaNodeJs } from 'react-icons/fa';
 import { SiOpencv, SiMediapipe, SiCplusplus, SiArduino, SiOllama, SiLangchain, SiTailwindcss, SiJavascript, SiTypescript, SiPrisma, SiBlender,
@@ -86,6 +86,20 @@ export default function Projects()
       ],
       team: { icon: <RiTeamLine />, text: "Team Size: 4" },
       link: "https://devpost.com/software/formify-k8vl4r"
+    },
+    {
+      name: "Gurt's Gambit",
+      image: "/videos/projects/gurts-gambit.mp4",
+      is_video: true,
+      // badge: "KH Project Checkpoint Winner",
+      // badge_color: "border-purple-200 text-purple-200",
+      description: "Complete 5 floors and obtain The Golden Ducky! Escape from Gurt and collect power-up's in this 3D rougelite platformer.",
+      tech: [<Tooltip text="Unity"><FaUnity key="unity" /></Tooltip>, 
+             <Tooltip text="C#"><TbBrandCSharp key="csharp" /></Tooltip>, 
+             <Tooltip text="Blender"><SiBlender key="blender" /></Tooltip>, 
+      ],
+      team: { icon: <RiTeamLine />, text: "Team Size: 5" },
+      link: "https://github.com/KianPWhelan/Gurts-Gambit"
     },
     {
       name: "Lock-In Buddy",
